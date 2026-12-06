@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PortraitLab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root,
+    [data-theme="dark"] {
+      --bg-primary: #08090D;
+      --bg-surface: #14151B;
+      --bg-secondary-surface: #1B1C24;
+      --border-color: #292A34;
+      --primary-blue: #438FF5;
+      --secondary-blue: #5368F5;
+      --accent-cyan: #36A9F4;
+      --text-primary: #FFFFFF;
+      --text-secondary: #A4A5B2;
+      --badge-bg: rgba(14, 16, 23, 0.75);
+      --card-shadow: 0 18px 42px rgba(0, 0, 0, 0.45);
+    }
+
+    [data-theme="light"] {
+      --bg-primary: #FFFFFF;
+      --bg-surface: #F8F8FA;
+      --bg-secondary-surface: #F2F2F6;
+      --border-color: #EEEEF1;
+      --primary-blue: #438FF5;
+      --secondary-blue: #5368F5;
+      --accent-cyan: #36A9F4;
+      --text-primary: #171717;
+      --text-secondary: #858585;
+      --badge-bg: rgba(255, 255, 255, 0.9);
+      --card-shadow: 0 12px 32px rgba(23, 23, 23, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-weight: 500;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.22s ease, color 0.22s ease;
+    }
+
+    /* Top App Bar matching PortraitLab Header */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: var(--bg-primary);
+      border-bottom: 1px solid var(--border-color);
+      backdrop-filter: blur(14px);
+    }
+
+    .top-bar-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      height: 62px;
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+
+    .brand-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 600;
+      font-size: 1.45rem;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .brand-pill {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(83, 104, 245, 0.16), rgba(67, 143, 245, 0.16));
+      border: 1px solid rgba(67, 143, 245, 0.45);
+      color: var(--accent-cyan);
+    }
+
+    .theme-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      height: 36px;
+      padding: 0 14px;
+      border-radius: 999px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      color: var(--text-primary);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .theme-toggle-btn:hover {
+      border-color: var(--primary-blue);
+    }
+
+    /* Main Container */
+    .page-container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+
+    /* Hero Editorial Header Card */
+    .hero-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 22px;
+      padding: 32px 28px;
+      margin-bottom: 28px;
+      box-shadow: var(--card-shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      top: -60px;
+      right: -60px;
+      width: 220px;
+      height: 220px;
+      background: radial-gradient(circle, rgba(67, 143, 245, 0.18) 0%, rgba(83, 104, 245, 0.05) 55%, transparent 75%);
+      pointer-events: none;
+    }
+
+    .eyebrow {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--primary-blue);
+      margin-bottom: 8px;
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 600;
+      font-size: clamp(1.85rem, 4vw, 2.4rem);
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+    }
+
+    .hero-subtitle {
+      font-size: 0.96rem;
+      color: var(--text-secondary);
+      max-width: 640px;
+      margin-bottom: 20px;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .meta-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background-color: var(--bg-secondary-surface);
+      border: 1px solid var(--border-color);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .meta-badge strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* Quick Summary Grid */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .summary-item {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .summary-item-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-cyan);
+      margin-bottom: 6px;
+    }
+
+    .summary-item-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .summary-item-desc {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    /* Policy Section Cards */
+    .policy-section {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 26px 26px;
+      margin-bottom: 18px;
+      transition: border-color 0.2s ease;
+    }
+
+    .policy-section:hover {
+      border-color: rgba(67, 143, 245, 0.45);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .section-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, var(--secondary-blue), var(--primary-blue));
+      color: #FFFFFF;
+      font-size: 0.82rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+    }
+
+    .policy-section p {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    .policy-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-section strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .policy-list {
+      list-style: none;
+      margin: 12px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .policy-list li {
+      position: relative;
+      padding: 12px 14px 12px 36px;
+      background-color: var(--bg-secondary-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .policy-list li::before {
+      content: "";
+      position: absolute;
+      left: 15px;
+      top: 19px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--primary-blue);
+      box-shadow: 0 0 8px var(--primary-blue);
+    }
+
+    /* Callout Box */
+    .callout-box {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 13px;
+      background: rgba(67, 143, 245, 0.1);
+      border: 1px solid rgba(67, 143, 245, 0.38);
+      color: var(--text-primary);
+      font-size: 0.88rem;
+    }
+
+    /* Contact Card */
+    .contact-card {
+      background: linear-gradient(135deg, rgba(83, 104, 245, 0.14), rgba(67, 143, 245, 0.08));
+      border: 1px solid rgba(67, 143, 245, 0.45);
+      border-radius: 20px;
+      padding: 26px;
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .contact-info h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .contact-info p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 44px;
+      padding: 0 20px;
+      border-radius: 12px;
+      background: linear-gradient(90deg, var(--secondary-blue), var(--primary-blue));
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: opacity 0.18s ease;
+    }
+
+    .contact-btn:hover {
+      opacity: 0.92;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 36px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border-color);
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+    }
+
+    @media (max-width: 600px) {
+      .hero-card,
+      .policy-section {
+        padding: 22px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <div class="brand">
+        <span class="brand-title">PortraitLab</span>
+        <span class="brand-pill">Privacy Policy</span>
+      </div>
+      <button class="theme-toggle-btn" id="themeToggle" type="button" aria-label="Toggle Dark or Light Mode">
+        <span id="themeLabel">Light Mode</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <section class="hero-card">
+      <div class="eyebrow">Discover · Copy · Create</div>
+      <h1 class="hero-title">PortraitLab Privacy Policy</h1>
+      <p class="hero-subtitle">
+        PortraitLab is a creative platform for discovering curated AI photography prompts and visual inspiration. This Privacy Policy explains clearly what information we collect, what stays strictly on your device, and how we protect your privacy.
+      </p>
+      <div class="meta-row">
+        <span class="meta-badge"><strong>Application:</strong> PortraitLab (Android)</span>
+        <span class="meta-badge"><strong>Effective Date:</strong> December 5, 2026</span>
+        <span class="meta-badge"><strong>Last Updated:</strong> December 5, 2026</span>
+      </div>
+    </section>
+
+    <div class="summary-grid">
+      <div class="summary-item">
+        <div class="summary-item-label">Cloud Database</div>
+        <div class="summary-item-title">Users &amp; Prompts Only</div>
+        <div class="summary-item-desc">
+          Cloud Firestore stores only registered user account records and curated AI prompt listings.
+        </div>
+      </div>
+      <div class="summary-item">
+        <div class="summary-item-label">On-Device Storage</div>
+        <div class="summary-item-title">Local Favorites &amp; History</div>
+        <div class="summary-item-desc">
+          Your saved favorites, copy history, recently viewed prompts, and theme settings remain stored locally on your device.
+        </div>
+      </div>
+      <div class="summary-item">
+        <div class="summary-item-label">Zero Hidden Tracking</div>
+        <div class="summary-item-title">No Ad Profiling</div>
+        <div class="summary-item-desc">
+          We never sell personal data, track your location, or read your clipboard without your action.
+        </div>
+      </div>
+    </div>
+
+    <section class="policy-section">
+      <div class="section-header">
+        <span class="section-number">1</span>
+        <h2 class="section-title">Information We Collect</h2>
+      </div>
+      <p>
+        PortraitLab is designed around data minimization. We only collect and process the information required to deliver curated AI photo prompts and optional user account authentication:
+      </p>
+      <ul class="policy-list">
+        <li>
+          <strong>Account Information (Optional):</strong> You can browse, filter (including Men and Women filters and photography categories), search, and copy prompts without creating an account. If you choose to sign up or log in to unlock Favorites, we process your email address, encrypted authentication credentials via Firebase Authentication, and a minimal user profile record in our Cloud Firestore <strong>users</strong> collection (user ID, email address, and account timestamps).
+        </li>
+        <li>
+          <strong>Public Prompt Metrics:</strong> When you open or copy a prompt from the <strong>prompts</strong> collection, PortraitLab updates aggregate view counts and copy counts on that prompt document to display community popularity. These counters do not publicly expose your identity.
+        </li>
+      </ul>
+    </section>
+
+    <section class="policy-section">
+      <div class="section-header">
+        <span class="section-number">2</span>
+        <h2 class="section-title">Information Stored Locally on Your Device</h2>
+      </div>
+      <p>
+        To keep your personal browsing and creative workflow fast and private, the following data is stored strictly locally on your Android device using local app storage and is <strong>not</strong> uploaded to Cloud Firestore:
+      </p>
+      <ul class="policy-list">
+        <li>
+          <strong>Saved Favorites &amp; Likes:</strong> Prompts you bookmark or like are saved in local on-device storage so you can access your collection anytime.
+        </li>
+        <li>
+          <strong>Copy History &amp; Recently Viewed Prompts:</strong> Prompts you copy to your clipboard and prompts you view are logged locally on your device so you can revisit or clear them anytime from the Profile screen.
+        </li>
+        <li>
+          <strong>App Preferences:</strong> Your appearance preference (Dark Mode or Light Mode), default browsing layout, and notification toggle state are stored locally on your device.
+        </li>
+      </ul>
+      <div class="callout-box">
+        You can clear your Copy History, Search History, and Recently Viewed History at any time directly inside the PortraitLab Profile tab, or by clearing app storage in Android Settings.
+      </div>
+    </section>
+
+    <section class="policy-section">
+      <div class="section-header">
+        <span class="section-number">3</span>
+        <h2 class="section-title">Clipboard &amp; External AI Apps (ChatGPT &amp; Gemini)</h2>
+      </div>
+      <p>
+        PortraitLab makes it easy to use curated prompts in your favorite AI image generators:
+      </p>
+      <ul class="policy-list">
+        <li>
+          <strong>Clipboard Write-Only Access:</strong> PortraitLab only writes text to your Android system clipboard when you explicitly tap the <strong>Copy Prompt</strong> button. PortraitLab never reads or monitors your clipboard in the background.
+        </li>
+        <li>
+          <strong>Opening ChatGPT or Google Gemini:</strong> After copying a prompt, PortraitLab presents an option to <strong>Open in ChatGPT</strong> or <strong>Open in Gemini</strong>. Selecting either button launches the respective installed Android application or official web app. Your use of ChatGPT (OpenAI) or Gemini (Google) is governed by their respective privacy policies and terms of service.
+        </li>
+      </ul>
+    </section>
+
+    <section class="policy-section">
+      <div class="section-header">
+        <span class="section-number">4</span>
+        <h2 class="section-title">Third-Party Services &amp; Infrastructure</h2>
+      </div>
+      <p>
+        PortraitLab relies on trusted cloud infrastructure providers solely to power authentication, prompt delivery, and image loading:
+      </p>
+      <ul class="policy-list">
+        <li>
+          <strong>Google Firebase (Authentication &amp; Cloud Firestore):</strong> Used to authenticate user accounts and host the <strong>users</strong> and <strong>prompts</strong> collections over encrypted HTTPS connections.
+        </li>
+        <li>
+          <strong>Image Hosting &amp; Content Delivery:</strong> Prompt preview images are loaded over standard network connections and cached temporarily on your device for smooth scrolling performance.
+        </li>
+      </ul>
+    </section>
+
+    <section class="policy-section">
+      <div class="section-header">
+        <span class="section-number">5</span>
+        <h2 class="section-title">Data Security &amp; Retention</h2>
+      </div>
+      <p>
+        All network communications between the PortraitLab Android app and Firebase servers are encrypted in transit using HTTPS/TLS. Cloud Firestore security rules enforce strict access controls so that each authenticated user can only read or update their own user document in the <strong>users</strong> collection.
+      </p>
+      <p>
+        We retain your user account record only for as long as your PortraitLab account remains active. Local on-device data (Favorites, Copy History, and Settings) remains on your device until you clear it in the app or uninstall PortraitLab.
+      </p>
+    </section>
+
+    <section class="policy-section">
+      <div class="section-header">
+        <span class="section-number">6</span>
+        <h2 class="section-title">Your Rights &amp; Data Deletion</h2>
+      </div>
+      <p>
+        You have full control over your information:
+      </p>
+      <ul class="policy-list">
+        <li>
+          <strong>Clear Local Data Instantly:</strong> Use the <strong>Copy History → Clear Copy History</strong> option in the Profile tab or clear the app's local storage in Android system settings.
+        </li>
+        <li>
+          <strong>Sign Out or Delete Your Account:</strong> You may sign out at any time from the Profile screen. To request permanent deletion of your PortraitLab user account and associated record in the <strong>users</strong> collection, contact us via the support email below and we will process your request promptly.
+        </li>
+      </ul>
+    </section>
+
+    <section class="policy-section">
+      <div class="section-header">
+        <span class="section-number">7</span>
+        <h2 class="section-title">Children's Privacy &amp; Policy Updates</h2>
+      </div>
+      <p>
+        PortraitLab is intended for general creative audiences and does not knowingly collect personal information from children under the age of 13. If you believe a child has submitted personal data to us, please contact us so we can remove it immediately.
+      </p>
+      <p>
+        We may update this Privacy Policy from time to time to reflect improvements to PortraitLab. Any updates will be posted on this page with a revised "Last Updated" date.
+      </p>
+    </section>
+
+    <div class="contact-card">
+      <div class="contact-info">
+        <h3>Questions about your privacy?</h3>
+        <p>Reach out to the PortraitLab team anytime at <strong>support@potraitlab.com</strong></p>
+      </div>
+      <a class="contact-btn" href="mailto:support@potraitlab.com?subject=PortraitLab%20Privacy%20Inquiry">
+        Contact Support
+      </a>
+    </div>
+
+    <footer class="footer">
+      &copy; 2026 PortraitLab — Discover. Copy. Create. All rights reserved.
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const htmlEl = document.documentElement;
+      const toggleBtn = document.getElementById('themeToggle');
+      const themeLabel = document.getElementById('themeLabel');
+
+      toggleBtn.addEventListener('click', function () {
+        const current = htmlEl.getAttribute('data-theme') || 'dark';
+        const next = current === 'dark' ? 'light' : 'dark';
+        htmlEl.setAttribute('data-theme', next);
+        themeLabel.textContent = next === 'dark' ? 'Light Mode' : 'Dark Mode';
+      });
+    })();
+  </script>
+</body>
+</html>
