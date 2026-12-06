@@ -590,7 +590,12 @@
     <div class="contact-card">
       <div class="contact-info">
         <h3>Questions about your privacy?</h3>
-        <p>Reach out to the PortraitLab team anytime at <strong>portraitlab18@gmail.com</strong></p>
+        <p>
+          Reach out to the PortraitLab team anytime at
+          <a href="mailto:portraitlab18@gmail.com">portraitlab18@gmail.com</a>
+        </p>
+      </div>
+    </div>
 
     <footer class="footer">
       &copy; 2026 PortraitLab — Discover. Copy. Create. All rights reserved.
@@ -603,12 +608,14 @@
       const toggleBtn = document.getElementById('themeToggle');
       const themeLabel = document.getElementById('themeLabel');
 
-      toggleBtn.addEventListener('click', function () {
-        const current = htmlEl.getAttribute('data-theme') || 'dark';
-        const next = current === 'dark' ? 'light' : 'dark';
-        htmlEl.setAttribute('data-theme', next);
-        themeLabel.textContent = next === 'dark' ? 'Light Mode' : 'Dark Mode';
-      });
+      if (toggleBtn && themeLabel) {
+        toggleBtn.addEventListener('click', function () {
+          const current = htmlEl.getAttribute('data-theme') || 'dark';
+          const next = current === 'dark' ? 'light' : 'dark';
+          htmlEl.setAttribute('data-theme', next);
+          themeLabel.textContent = next === 'dark' ? 'Light Mode' : 'Dark Mode';
+        });
+      }
     })();
   </script>
 </body>
