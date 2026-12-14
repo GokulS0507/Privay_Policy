@@ -1,43 +1,70 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — PortraitLab</title>
+  <meta name="description" content="Official Privacy Policy for BudgetBuddy — 100% offline personal expense tracker, budget manager, and bill splitter for Android." />
+  <meta name="theme-color" content="#F9F7F2" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#141418" media="(prefers-color-scheme: dark)" />
+  <title>Privacy Policy — BudgetBuddy</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <style>
-    :root,
-    [data-theme="dark"] {
-      --bg-primary: #08090D;
-      --bg-surface: #14151B;
-      --bg-secondary-surface: #1B1C24;
-      --border-color: #292A34;
-      --primary-blue: #438FF5;
-      --secondary-blue: #5368F5;
-      --accent-cyan: #36A9F4;
-      --text-primary: #FFFFFF;
-      --text-secondary: #A4A5B2;
-      --badge-bg: rgba(14, 16, 23, 0.75);
-      --card-shadow: 0 18px 42px rgba(0, 0, 0, 0.45);
+    :root {
+      /* BudgetBuddy Playful Neo-Brutalist Finance Palette (Light) */
+      --buddy-orange: #FF7A1A;
+      --buddy-orange-light: #FFA552;
+      --buddy-orange-dark: #E85D04;
+
+      --buddy-purple: #A855F7;
+      --buddy-purple-light: #D88BFF;
+
+      --buddy-turquoise: #14B8A6;
+      --buddy-turquoise-light: #5EEAD4;
+
+      --buddy-yellow: #FACC15;
+      --buddy-yellow-light: #FDE047;
+
+      --buddy-coral: #FF6B6B;
+      --buddy-coral-light: #FF9E9E;
+
+      --buddy-blue: #3B82F6;
+      --buddy-blue-light: #93C5FD;
+
+      --buddy-green: #16A34A;
+      --buddy-green-soft: #D9F9E6;
+
+      --bg: #F9F7F2;
+      --surface: #FFFFFF;
+      --surface-variant: #F1EFEA;
+      --warm-cream: #FFF4D9;
+      --ink: #121212;
+      --ink-static: #121212;
+      --muted: #5C5C66;
+      --divider: #E4E2DD;
+      --border: #121212;
+      --shadow: #121212;
+
+      --radius-card: 22px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+      --radius-pill: 999px;
+      --border-w: 2px;
     }
 
-    [data-theme="light"] {
-      --bg-primary: #FFFFFF;
-      --bg-surface: #F8F8FA;
-      --bg-secondary-surface: #F2F2F6;
-      --border-color: #EEEEF1;
-      --primary-blue: #438FF5;
-      --secondary-blue: #5368F5;
-      --accent-cyan: #36A9F4;
-      --text-primary: #171717;
-      --text-secondary: #858585;
-      --badge-bg: rgba(255, 255, 255, 0.9);
-      --card-shadow: 0 12px 32px rgba(23, 23, 23, 0.06);
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141418;
+        --surface: #1F1F26;
+        --surface-variant: #2B2B36;
+        --warm-cream: #2B2518;
+        --ink: #F7F7F9;
+        --muted: #A0A0AE;
+        --divider: #31313D;
+        --border: #000000;
+        --shadow: #000000;
+      }
     }
 
     * {
@@ -48,314 +75,541 @@
 
     html {
       scroll-behavior: smooth;
+      scroll-padding-top: 84px;
     }
 
     body {
-      background-color: var(--bg-primary);
-      color: var(--text-primary);
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      font-weight: 500;
-      line-height: 1.7;
+      font-family: "Lexend", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      font-size: 15px;
       -webkit-font-smoothing: antialiased;
-      transition: background-color 0.22s ease, color 0.22s ease;
+      min-height: 100vh;
     }
 
-    /* Top App Bar matching PortraitLab Header */
+    h1, h2, h3, .font-display {
+      font-family: "Space Grotesk", "Lexend", -apple-system, BlinkMacSystemFont, sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Sticky Neo-Brutalist Top App Bar (matches BudgetBuddyTopAppBar) */
     .top-bar {
       position: sticky;
       top: 0;
-      z-index: 100;
-      background-color: var(--bg-primary);
-      border-bottom: 1px solid var(--border-color);
-      backdrop-filter: blur(14px);
+      z-index: 50;
+      background-color: var(--bg);
+      border-bottom: 2px solid var(--border);
     }
 
     .top-bar-inner {
       max-width: 820px;
       margin: 0 auto;
-      height: 62px;
-      padding: 0 20px;
+      padding: 12px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 12px;
     }
 
     .brand {
-      display: flex;
+      display: inline-flex;
       align-items: center;
       gap: 10px;
-      text-decoration: none;
-      color: var(--text-primary);
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--buddy-orange-light), var(--buddy-orange));
+      border: 1.8px solid var(--border);
+      box-shadow: 0 2.5px 0 var(--shadow);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink-static);
+      flex-shrink: 0;
     }
 
     .brand-title {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-weight: 600;
-      font-size: 1.45rem;
-      letter-spacing: -0.02em;
-      color: var(--text-primary);
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      font-size: 20px;
+      line-height: 1.1;
+      color: var(--ink);
     }
 
-    .brand-pill {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 0.72rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      padding: 3px 10px;
-      border-radius: 999px;
-      background: linear-gradient(90deg, rgba(83, 104, 245, 0.16), rgba(67, 143, 245, 0.16));
-      border: 1px solid rgba(67, 143, 245, 0.45);
-      color: var(--accent-cyan);
-    }
-
-    .theme-toggle-btn {
+    .top-pill {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      height: 36px;
-      padding: 0 14px;
-      border-radius: 999px;
-      background-color: var(--bg-surface);
-      border: 1px solid var(--border-color);
-      color: var(--text-primary);
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 0.8rem;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--buddy-orange);
+      color: var(--ink-static);
       font-weight: 600;
-      cursor: pointer;
-      transition: border-color 0.18s ease, background-color 0.18s ease;
+      font-size: 12.5px;
+      border: 1.8px solid var(--border);
+      box-shadow: 0 2.5px 0 var(--shadow);
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+      min-height: 36px;
     }
 
-    .theme-toggle-btn:hover {
-      border-color: var(--primary-blue);
+    .top-pill:hover {
+      background: var(--buddy-orange-light);
+    }
+
+    .top-pill:active {
+      transform: translateY(2px);
+      box-shadow: 0 0.5px 0 var(--shadow);
     }
 
     /* Main Container */
-    .page-container {
+    .container {
       max-width: 820px;
       margin: 0 auto;
-      padding: 40px 20px 72px;
+      padding: 24px 18px 56px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
     }
 
-    /* Hero Editorial Header Card */
-    .hero-card {
-      background-color: var(--bg-surface);
-      border: 1px solid var(--border-color);
-      border-radius: 22px;
-      padding: 32px 28px;
-      margin-bottom: 28px;
-      box-shadow: var(--card-shadow);
+    /* Signature NeoCard */
+    .neo-card {
+      background: var(--surface);
+      border: var(--border-w) solid var(--border);
+      border-radius: var(--radius-card);
+      box-shadow: 0 4px 0 var(--shadow);
+      padding: 20px;
+    }
+
+    .neo-card--cream {
+      background: var(--warm-cream);
+    }
+
+    .neo-card--hero {
+      background: linear-gradient(155deg, #FFF7E3 0%, #FFE8BA 100%);
+      color: var(--ink-static);
+      padding: 24px 22px;
       position: relative;
       overflow: hidden;
     }
 
-    .hero-card::before {
-      content: "";
-      position: absolute;
-      top: -60px;
-      right: -60px;
-      width: 220px;
-      height: 220px;
-      background: radial-gradient(circle, rgba(67, 143, 245, 0.18) 0%, rgba(83, 104, 245, 0.05) 55%, transparent 75%);
-      pointer-events: none;
+    @media (prefers-color-scheme: dark) {
+      .neo-card--hero {
+        background: linear-gradient(155deg, #2D2518 0%, #241E15 100%);
+        color: var(--ink);
+      }
     }
 
-    .eyebrow {
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.09em;
-      color: var(--primary-blue);
-      margin-bottom: 8px;
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--surface);
+      color: var(--ink);
+      border: 1.6px solid var(--border);
+      box-shadow: 0 2px 0 var(--shadow);
+      font-size: 12.5px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .hero-badge svg {
+      color: var(--buddy-orange);
+      flex-shrink: 0;
     }
 
     .hero-title {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-weight: 600;
-      font-size: clamp(1.85rem, 4vw, 2.4rem);
-      line-height: 1.22;
-      letter-spacing: -0.02em;
-      color: var(--text-primary);
-      margin-bottom: 12px;
+      font-size: clamp(26px, 5vw, 34px);
+      line-height: 1.15;
+      font-weight: 700;
+      margin-bottom: 10px;
     }
 
     .hero-subtitle {
-      font-size: 0.96rem;
-      color: var(--text-secondary);
-      max-width: 640px;
-      margin-bottom: 20px;
+      font-size: 15px;
+      color: var(--muted);
+      max-width: 66ch;
+      margin-bottom: 18px;
     }
 
-    .meta-row {
+    @media (prefers-color-scheme: light) {
+      .neo-card--hero .hero-subtitle {
+        color: #3E3A34;
+      }
+    }
+
+    .meta-strip {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border-color);
+      gap: 8px;
     }
 
-    .meta-badge {
+    .meta-chip {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 6px 13px;
-      border-radius: 999px;
-      background-color: var(--bg-secondary-surface);
-      border: 1px solid var(--border-color);
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--text-secondary);
+      padding: 6px 11px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--ink-static);
+      border: 1.5px solid var(--border);
+      font-size: 12.5px;
+      font-weight: 500;
     }
 
-    .meta-badge strong {
-      color: var(--text-primary);
-      font-weight: 600;
+    @media (prefers-color-scheme: dark) {
+      .meta-chip {
+        background: var(--surface);
+        color: var(--ink);
+      }
     }
 
-    /* Quick Summary Grid */
-    .summary-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 14px;
-      margin-bottom: 28px;
-    }
-
-    .summary-item {
-      background-color: var(--bg-surface);
-      border: 1px solid var(--border-color);
-      border-radius: 16px;
-      padding: 18px;
-    }
-
-    .summary-item-label {
-      font-size: 0.75rem;
+    .meta-chip strong {
+      font-family: "Space Grotesk", sans-serif;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent-cyan);
-      margin-bottom: 6px;
     }
 
-    .summary-item-title {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: 1.05rem;
-      font-weight: 600;
-      color: var(--text-primary);
-      margin-bottom: 6px;
+    /* 4 NeoStatTile Privacy-at-a-Glance Grid */
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
     }
 
-    .summary-item-desc {
-      font-size: 0.85rem;
-      color: var(--text-secondary);
-      line-height: 1.55;
+    @media (max-width: 720px) {
+      .stat-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
     }
 
-    /* Policy Section Cards */
-    .policy-section {
-      background-color: var(--bg-surface);
-      border: 1px solid var(--border-color);
+    .stat-tile {
+      border: var(--border-w) solid var(--border);
       border-radius: 20px;
-      padding: 26px 26px;
-      margin-bottom: 18px;
-      transition: border-color 0.2s ease;
+      box-shadow: 0 3.5px 0 var(--shadow);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--ink-static);
+      position: relative;
+      overflow: hidden;
     }
 
-    .policy-section:hover {
-      border-color: rgba(67, 143, 245, 0.45);
+    .stat-tile::after {
+      content: "";
+      position: absolute;
+      top: -8px;
+      right: -8px;
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.25);
+      pointer-events: none;
+    }
+
+    .stat-tile--orange {
+      background: linear-gradient(135deg, var(--buddy-orange-light), var(--buddy-orange));
+    }
+
+    .stat-tile--turquoise {
+      background: linear-gradient(135deg, var(--buddy-turquoise-light), var(--buddy-turquoise));
+    }
+
+    .stat-tile--yellow {
+      background: linear-gradient(135deg, var(--buddy-yellow-light), var(--buddy-yellow));
+    }
+
+    .stat-tile--purple {
+      background: linear-gradient(135deg, var(--buddy-purple-light), #C084FC);
+    }
+
+    .stat-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1.5px solid #121212;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #121212;
+      align-self: flex-end;
+      position: relative;
+      z-index: 1;
+    }
+
+    .stat-label {
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 1.2;
+      margin-bottom: 3px;
+    }
+
+    .stat-desc {
+      font-size: 12px;
+      line-height: 1.35;
+      color: rgba(18, 18, 18, 0.84);
+      font-weight: 500;
+    }
+
+    /* Quick Jump Pill Nav (matches BudgetBuddy pill bar) */
+    .jump-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 12px 14px;
+      background: var(--surface);
+      border: var(--border-w) solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 3px 0 var(--shadow);
+    }
+
+    .jump-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 7px 13px;
+      border-radius: var(--radius-pill);
+      background: var(--surface-variant);
+      border: 1.5px solid var(--border);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink);
+      transition: background-color 0.12s ease, transform 0.1s ease;
+    }
+
+    .jump-pill:hover,
+    .jump-pill:focus-visible {
+      background: var(--buddy-yellow-light);
+      color: var(--ink-static);
+      outline: none;
+    }
+
+    .jump-pill:active {
+      transform: translateY(1px);
+    }
+
+    /* Section Cards (matches LegalTextSectionCard) */
+    .policy-section {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
     }
 
     .section-header {
       display: flex;
       align-items: center;
       gap: 12px;
-      margin-bottom: 14px;
     }
 
-    .section-number {
+    .section-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 11px;
+      background: var(--warm-cream);
+      border: 1.6px solid var(--border);
+      box-shadow: 0 2px 0 var(--shadow);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 30px;
-      height: 30px;
-      border-radius: 9px;
-      background: linear-gradient(135deg, var(--secondary-blue), var(--primary-blue));
-      color: #FFFFFF;
-      font-size: 0.82rem;
+      font-family: "Space Grotesk", sans-serif;
       font-weight: 700;
+      font-size: 15px;
+      color: var(--buddy-orange);
       flex-shrink: 0;
     }
 
-    .section-title {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: 1.3rem;
-      font-weight: 600;
-      color: var(--text-primary);
-      letter-spacing: -0.01em;
+    .section-header h2 {
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--ink);
     }
 
-    .policy-section p {
-      font-size: 0.94rem;
-      color: var(--text-secondary);
-      margin-bottom: 12px;
+    .policy-body {
+      color: var(--muted);
+      font-size: 14.5px;
+      line-height: 1.68;
     }
 
-    .policy-section p:last-child {
-      margin-bottom: 0;
-    }
-
-    .policy-section strong {
-      color: var(--text-primary);
+    .policy-body strong {
+      color: var(--ink);
       font-weight: 600;
     }
 
     .policy-list {
       list-style: none;
-      margin: 12px 0;
       display: flex;
       flex-direction: column;
       gap: 10px;
+      margin-top: 2px;
     }
 
     .policy-list li {
-      position: relative;
-      padding: 12px 14px 12px 36px;
-      background-color: var(--bg-secondary-surface);
-      border: 1px solid var(--border-color);
-      border-radius: 12px;
-      font-size: 0.9rem;
-      color: var(--text-secondary);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 14.5px;
+      line-height: 1.58;
     }
 
     .policy-list li::before {
       content: "";
-      position: absolute;
-      left: 15px;
-      top: 19px;
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background-color: var(--primary-blue);
-      box-shadow: 0 0 8px var(--primary-blue);
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: var(--buddy-orange);
+      border: 1.5px solid var(--border);
+      margin-top: 7px;
+      flex-shrink: 0;
     }
 
-    /* Callout Box */
-    .callout-box {
-      margin-top: 14px;
+    .policy-list strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: var(--surface-variant);
+      border: 1px solid var(--divider);
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    /* Permission Rows (matches PermissionStatusRow in DataSafetyModal) */
+    .perm-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .perm-item {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 14px;
+      border-radius: var(--radius-md);
+      background: var(--surface-variant);
+      border: 1.5px solid var(--border);
+    }
+
+    .perm-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .perm-title {
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+
+    .perm-desc {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .status-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 10px;
+      border: 1.4px solid var(--border);
+      font-size: 11.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+      color: var(--ink-static);
+    }
+
+    .status-tag--optional {
+      background: var(--buddy-yellow-light);
+    }
+
+    .status-tag--local {
+      background: var(--buddy-turquoise-light);
+    }
+
+    .status-tag--none {
+      background: var(--buddy-green-soft);
+    }
+
+    /* Google Play Data Safety Table */
+    .safety-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    @media (max-width: 600px) {
+      .safety-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .safety-box {
+      padding: 13px 14px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--border);
+      background: var(--surface-variant);
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .safety-key {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .safety-val {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    /* Callout Notice Box */
+    .callout {
       padding: 14px 16px;
-      border-radius: 13px;
-      background: rgba(67, 143, 245, 0.1);
-      border: 1px solid rgba(67, 143, 245, 0.38);
-      color: var(--text-primary);
-      font-size: 0.88rem;
+      border-radius: var(--radius-md);
+      background: var(--warm-cream);
+      border: 1.5px solid var(--border);
+      font-size: 13.8px;
+      color: var(--ink);
+      line-height: 1.55;
     }
 
-    /* Contact Card */
+    .callout strong {
+      font-weight: 700;
+    }
+
+    /* Contact Card & Tactile Neo Button */
     .contact-card {
-      background: linear-gradient(135deg, rgba(83, 104, 245, 0.14), rgba(67, 143, 245, 0.08));
-      border: 1px solid rgba(67, 143, 245, 0.45);
-      border-radius: 20px;
-      padding: 26px;
-      margin-top: 24px;
+      background: linear-gradient(145deg, #FFF7E3 0%, #FFE4B5 100%);
+      color: var(--ink-static);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -363,53 +617,166 @@
       gap: 16px;
     }
 
-    .contact-info h3 {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: 1.25rem;
-      font-weight: 600;
-      color: var(--text-primary);
-      margin-bottom: 4px;
+    @media (prefers-color-scheme: dark) {
+      .contact-card {
+        background: linear-gradient(145deg, #2B2418 0%, #231D15 100%);
+        color: var(--ink);
+      }
     }
 
-    .contact-info p {
-      font-size: 0.9rem;
-      color: var(--text-secondary);
+    .contact-text {
+      flex: 1 1 280px;
     }
 
-    .contact-btn {
+    .contact-text h2 {
+      font-size: 20px;
+      margin-bottom: 6px;
+    }
+
+    .contact-text p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    @media (prefers-color-scheme: light) {
+      .contact-text p {
+        color: #3E3A34;
+      }
+    }
+
+    .neo-btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      height: 44px;
-      padding: 0 20px;
-      border-radius: 12px;
-      background: linear-gradient(90deg, var(--secondary-blue), var(--primary-blue));
-      color: #FFFFFF;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 0.88rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: opacity 0.18s ease;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 20px;
+      border-radius: 14px;
+      background: var(--buddy-orange);
+      color: var(--ink-static);
+      border: 2px solid var(--border);
+      box-shadow: 0 3.5px 0 var(--shadow);
+      font-weight: 700;
+      font-size: 14.5px;
+      transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.12s ease;
     }
 
-    .contact-btn:hover {
-      opacity: 0.92;
+    .neo-btn:hover {
+      background: var(--buddy-orange-light);
+    }
+
+    .neo-btn:active {
+      transform: translateY(2px);
+      box-shadow: 0 1.5px 0 var(--shadow);
+    }
+
+    /* Pure HTML Expandable FAQ using <details> */
+    .faq-item {
+      border: 1.6px solid var(--border);
+      border-radius: var(--radius-md);
+      background: var(--surface-variant);
+      overflow: hidden;
+    }
+
+    .faq-item + .faq-item {
+      margin-top: 10px;
+    }
+
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 13px 15px;
+      font-weight: 600;
+      font-size: 14.5px;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 48px;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary::after {
+      content: "+";
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      font-size: 19px;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1.4px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .faq-item[open] summary::after {
+      content: "−";
+      background: var(--buddy-orange);
+      color: var(--ink-static);
+    }
+
+    .faq-answer {
+      padding: 0 15px 14px;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.6;
+      border-top: 1px dashed var(--divider);
+      padding-top: 11px;
     }
 
     /* Footer */
-    .footer {
-      margin-top: 36px;
-      padding-top: 22px;
-      border-top: 1px solid var(--border-color);
-      text-align: center;
-      font-size: 0.82rem;
-      color: var(--text-secondary);
+    .site-footer {
+      border-top: 2px solid var(--border);
+      background: var(--surface);
+      padding: 20px 18px;
     }
 
-    @media (max-width: 600px) {
-      .hero-card,
-      .policy-section {
-        padding: 22px 18px;
+    .footer-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .footer-inner strong {
+      color: var(--ink);
+    }
+
+    @media (max-width: 520px) {
+      .perm-item {
+        flex-direction: column;
+      }
+      .neo-card {
+        padding: 16px;
+      }
+      .neo-card--hero {
+        padding: 18px 16px;
+      }
+    }
+
+    @media print {
+      .top-bar, .jump-nav {
+        display: none;
+      }
+      body {
+        background: #FFFFFF;
+        color: #121212;
+      }
+      .neo-card, .stat-tile {
+        box-shadow: none;
+        break-inside: avoid;
       }
     }
   </style>
@@ -417,206 +784,350 @@
 <body>
   <header class="top-bar">
     <div class="top-bar-inner">
-      <div class="brand">
-        <span class="brand-title">PortraitLab</span>
-        <span class="brand-pill">Privacy Policy</span>
-      </div>
-      <button class="theme-toggle-btn" id="themeToggle" type="button" aria-label="Toggle Dark or Light Mode">
-        <span id="themeLabel">Light Mode</span>
-      </button>
+      <a class="brand" href="#top" aria-label="BudgetBuddy Privacy Policy">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" />
+            <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" />
+          </svg>
+        </span>
+        <span class="brand-title">BudgetBuddy</span>
+      </a>
+      <a class="top-pill" href="#contact">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect width="20" height="16" x="2" y="4" rx="2" />
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+        </svg>
+        Contact Us
+      </a>
     </div>
   </header>
 
-  <main class="page-container">
-    <section class="hero-card">
-      <div class="eyebrow">Discover · Copy · Create</div>
-      <h1 class="hero-title">PortraitLab Privacy Policy</h1>
+  <main id="top" class="container">
+    <!-- Hero Banner (matches PrivacyPolicyModal top cream card) -->
+    <section class="neo-card neo-card--hero" aria-labelledby="policy-heading">
+      <div class="hero-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm-1.06 13.54L7.4 12l1.41-1.41 2.12 2.12 4.24-4.24 1.41 1.41-5.64 5.66z" />
+        </svg>
+        100% Offline &bull; Zero Data Collection
+      </div>
+      <h1 id="policy-heading" class="hero-title">Privacy Policy</h1>
       <p class="hero-subtitle">
-        PortraitLab is a creative platform for discovering curated AI photography prompts and visual inspiration. This Privacy Policy explains clearly what information we collect, what stays strictly on your device, and how we protect your privacy.
+        BudgetBuddy is built from the ground up as a strictly offline personal expense tracker, budget manager, and money splitter. Your financial records stay privately on your Android device — never on our servers.
       </p>
-      <div class="meta-row">
-        <span class="meta-badge"><strong>Application:</strong> PortraitLab (Android)</span>
-        <span class="meta-badge"><strong>Effective Date:</strong> December 5, 2026</span>
-        <span class="meta-badge"><strong>Last Updated:</strong> December 5, 2026</span>
+      <div class="meta-strip">
+        <span class="meta-chip">Effective: <strong>December 13, 2026</strong></span>
+        <span class="meta-chip">Version: <strong>v1.0</strong></span>
+        <span class="meta-chip">Package: <strong>com.aistudio.budgetbuddy.xkpqzm</strong></span>
       </div>
     </section>
 
-    <div class="summary-grid">
-      <div class="summary-item">
-        <div class="summary-item-label">Cloud Database</div>
-        <div class="summary-item-title">Users &amp; Prompts Only</div>
-        <div class="summary-item-desc">
-          Cloud Firestore stores only registered user account records and curated AI prompt listings.
+    <!-- 4 NeoStatTile Privacy-at-a-Glance Cards -->
+    <section class="stat-grid" aria-label="Privacy highlights">
+      <article class="stat-tile stat-tile--orange">
+        <span class="stat-icon" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 2l20 20" />
+            <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 0 1 3.5 7.35" />
+          </svg>
+        </span>
+        <div>
+          <div class="stat-label">No Data Collected</div>
+          <div class="stat-desc">Nothing is sent to any cloud server or developer backend.</div>
+        </div>
+      </article>
+
+      <article class="stat-tile stat-tile--turquoise">
+        <span class="stat-icon" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            <path d="m9 12 2 2 4-4" />
+          </svg>
+        </span>
+        <div>
+          <div class="stat-label">No Data Shared</div>
+          <div class="stat-desc">Zero third-party sharing, ads, or analytics SDKs.</div>
+        </div>
+      </article>
+
+      <article class="stat-tile stat-tile--yellow">
+        <span class="stat-icon" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="2" x2="22" y1="2" y2="22" />
+            <path d="M8.5 16.5a5 5 0 0 1 7 0" />
+            <path d="M2 8.82a15 15 0 0 1 4.17-2.65" />
+            <path d="M10.66 5c4.01-.36 8.14.9 11.34 3.76" />
+            <path d="M16.85 11.25a10 10 0 0 1 2.22 1.68" />
+            <path d="M5 12.86a10 10 0 0 1 5.17-2.69" />
+            <circle cx="12" cy="20" r="1" />
+          </svg>
+        </span>
+        <div>
+          <div class="stat-label">No Internet Perm</div>
+          <div class="stat-desc">BudgetBuddy never requests the INTERNET permission.</div>
+        </div>
+      </article>
+
+      <article class="stat-tile stat-tile--purple">
+        <span class="stat-icon" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+            <circle cx="9" cy="9" r="2" />
+            <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+          </svg>
+        </span>
+        <div>
+          <div class="stat-label">Zero Storage Perms</div>
+          <div class="stat-desc">Uses Android Photo Picker, MediaStore, and SAF.</div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Quick Section Navigation Pills -->
+    <nav class="jump-nav" aria-label="Privacy policy sections">
+      <a class="jump-pill" href="#overview">1. Overview</a>
+      <a class="jump-pill" href="#local-data">2. Local Data</a>
+      <a class="jump-pill" href="#no-tracking">3. Offline &amp; No Ads</a>
+      <a class="jump-pill" href="#permissions">4. Permissions</a>
+      <a class="jump-pill" href="#exports">5. Exports &amp; Backups</a>
+      <a class="jump-pill" href="#data-safety">6. Data Safety</a>
+      <a class="jump-pill" href="#deletion">7. Deletion &amp; Rights</a>
+      <a class="jump-pill" href="#children">8. Children</a>
+      <a class="jump-pill" href="#disclaimer">9. Disclaimer</a>
+      <a class="jump-pill" href="#contact">10. Contact</a>
+    </nav>
+
+    <!-- Section 1 -->
+    <section id="overview" class="neo-card policy-section">
+      <div class="section-header">
+        <span class="section-num">1</span>
+        <h2>Privacy-First, 100% Offline Design</h2>
+      </div>
+      <p class="policy-body">
+        <strong>BudgetBuddy</strong> (Android package <code>com.aistudio.budgetbuddy.xkpqzm</code>) is a strictly offline personal finance application designed to help you track expenses, manage accounts, plan monthly budgets, and split bills with friends without sacrificing your privacy.
+      </p>
+      <p class="policy-body">
+        We do <strong>not</strong> require user accounts or sign-in, we do <strong>not</strong> operate remote servers or cloud databases, and we never collect, transmit, sell, rent, or trade your personal or financial information.
+      </p>
+    </section>
+
+    <!-- Section 2 -->
+    <section id="local-data" class="neo-card policy-section">
+      <div class="section-header">
+        <span class="section-num">2</span>
+        <h2>Information Stored Locally on Your Device</h2>
+      </div>
+      <p class="policy-body">
+        Every piece of data you create or import in BudgetBuddy stays exclusively inside your device's private application sandbox (local SQLite Room database and app-private storage):
+      </p>
+      <ul class="policy-list">
+        <li><span><strong>Transactions:</strong> Amounts, descriptions, dates, times, categories, personal notes, and transfers between accounts.</span></li>
+        <li><span><strong>Accounts &amp; Wallets:</strong> Account names, types (cash, bank, card, wallet), balances, credit card limits, and optional last 4 digits.</span></li>
+        <li><span><strong>Monthly &amp; Category Budgets:</strong> Overall monthly spending targets and per-category budget limits.</span></li>
+        <li><span><strong>Money Splitter Records:</strong> Saved bill titles, participant names, split methods (equal, exact, percentage, or shares), settlement status, and optional notes.</span></li>
+        <li><span><strong>Optional Receipt Photos:</strong> Photos you explicitly attach to a transaction using the Android Photo Picker, saved inside BudgetBuddy's private app directory.</span></li>
+        <li><span><strong>App Preferences:</strong> Selected currency, date format, display theme, language, and daily reminder notification settings.</span></li>
+      </ul>
+      <div class="callout">
+        <strong>Automatic Cloud Backup Excluded:</strong> BudgetBuddy explicitly excludes your financial database, preferences, receipts, and exports from automatic Google Cloud Backup via Android's <code>data_extraction_rules.xml</code>, while still supporting encrypted local cable/device-to-device transfer when you upgrade phones.
+      </div>
+    </section>
+
+    <!-- Section 3 -->
+    <section id="no-tracking" class="neo-card policy-section">
+      <div class="section-header">
+        <span class="section-num">3</span>
+        <h2>No Internet Access, Advertising, or Tracking</h2>
+      </div>
+      <ul class="policy-list">
+        <li><span><strong>No Network Permission:</strong> BudgetBuddy does <strong>not</strong> request the <code>android.permission.INTERNET</code> permission and is technically unable to transmit your records over the internet.</span></li>
+        <li><span><strong>No Advertising:</strong> The app contains zero advertisements and zero ad-network SDKs.</span></li>
+        <li><span><strong>No Analytics or Profiling:</strong> The app includes no third-party analytics, behavioral tracking, fingerprinting, or remote crash-reporting SDKs.</span></li>
+        <li><span><strong>No Third-Party Data Sharing:</strong> Because we do not collect your data, we never share or disclose it to any third party.</span></li>
+      </ul>
+    </section>
+
+    <!-- Section 4 -->
+    <section id="permissions" class="neo-card policy-section">
+      <div class="section-header">
+        <span class="section-num">4</span>
+        <h2>Device Permissions Explained</h2>
+      </div>
+      <p class="policy-body">
+        BudgetBuddy follows strict permission minimization. Every runtime permission is completely optional and only requested when you activate the corresponding feature:
+      </p>
+      <div class="perm-list">
+        <div class="perm-item">
+          <div class="perm-content">
+            <div class="perm-title">Microphone &mdash; <code>RECORD_AUDIO</code></div>
+            <div class="perm-desc">Requested only when you tap <strong>Voice Entry</strong> to dictate an expense. Speech is passed to Android's built-in Speech Recognizer to convert voice into transaction text. BudgetBuddy never records, stores, or uploads raw audio files.</div>
+          </div>
+          <span class="status-tag status-tag--optional">Optional</span>
+        </div>
+
+        <div class="perm-item">
+          <div class="perm-content">
+            <div class="perm-title">Notifications &mdash; <code>POST_NOTIFICATIONS</code></div>
+            <div class="perm-desc">Requested on Android 13+ only when you enable Daily Check-in Reminders or Monthly Budget Threshold Alerts under <strong>Settings &rarr; Notifications</strong>.</div>
+          </div>
+          <span class="status-tag status-tag--optional">Optional</span>
+        </div>
+
+        <div class="perm-item">
+          <div class="perm-content">
+            <div class="perm-title">Vibration &amp; Reboot Rescheduling &mdash; <code>VIBRATE</code>, <code>RECEIVE_BOOT_COMPLETED</code></div>
+            <div class="perm-desc">Used solely on-device to vibrate on local reminder notifications and to keep your scheduled local daily reminders active after a phone restart or timezone change.</div>
+          </div>
+          <span class="status-tag status-tag--local">Local Only</span>
+        </div>
+
+        <div class="perm-item">
+          <div class="perm-content">
+            <div class="perm-title">Photos, Media &amp; Files &mdash; Zero Broad Storage Permissions</div>
+            <div class="perm-desc">BudgetBuddy never asks for <code>READ_EXTERNAL_STORAGE</code> or <code>READ_MEDIA_IMAGES</code>. Attaching receipts uses the zero-permission Android Photo Picker (<code>PickVisualMedia</code>); exports and ZIP backups use MediaStore Downloads and Android's Storage Access Framework (SAF).</div>
+          </div>
+          <span class="status-tag status-tag--none">Not Requested</span>
         </div>
       </div>
-      <div class="summary-item">
-        <div class="summary-item-label">On-Device Storage</div>
-        <div class="summary-item-title">Local Favorites &amp; History</div>
-        <div class="summary-item-desc">
-          Your saved favorites, copy history, recently viewed prompts, and theme settings remain stored locally on your device.
+    </section>
+
+    <!-- Section 5 -->
+    <section id="exports" class="neo-card policy-section">
+      <div class="section-header">
+        <span class="section-num">5</span>
+        <h2>User-Initiated Exports, Local Backups &amp; Sharing</h2>
+      </div>
+      <p class="policy-body">
+        BudgetBuddy lets you export Excel (<code>.xlsx</code>) spreadsheets, PDF (<code>.pdf</code>) financial reports, local ZIP backups, and Money Splitter text summaries. All exported files are generated locally on your device.
+      </p>
+      <p class="policy-body">
+        Files or split summaries are only shared outside the app when you explicitly tap <strong>Share</strong> and select a destination app through Android's system share sheet. Because BudgetBuddy has no cloud sync, please safeguard your exported files and create periodic local ZIP backups before switching phones or uninstalling the app.
+      </p>
+    </section>
+
+    <!-- Section 6 -->
+    <section id="data-safety" class="neo-card policy-section">
+      <div class="section-header">
+        <span class="section-num">6</span>
+        <h2>Google Play Data Safety Summary</h2>
+      </div>
+      <p class="policy-body">
+        For transparency and Google Play Store compliance, here is how BudgetBuddy handles user data:
+      </p>
+      <div class="safety-grid">
+        <div class="safety-box">
+          <span class="safety-key">Data Collected</span>
+          <span class="safety-val">None (0 types)</span>
+        </div>
+        <div class="safety-box">
+          <span class="safety-key">Data Shared with Third Parties</span>
+          <span class="safety-val">None (0 types)</span>
+        </div>
+        <div class="safety-box">
+          <span class="safety-key">Account Registration</span>
+          <span class="safety-val">Not Required</span>
+        </div>
+        <div class="safety-box">
+          <span class="safety-key">Storage Location</span>
+          <span class="safety-val">Private On-Device Sandbox</span>
         </div>
       </div>
-      <div class="summary-item">
-        <div class="summary-item-label">Zero Hidden Tracking</div>
-        <div class="summary-item-title">No Ad Profiling</div>
-        <div class="summary-item-desc">
-          We never sell personal data, track your location, or read your clipboard without your action.
-        </div>
-      </div>
-    </div>
+    </section>
 
-    <section class="policy-section">
+    <!-- Section 7 -->
+    <section id="deletion" class="neo-card policy-section">
       <div class="section-header">
-        <span class="section-number">1</span>
-        <h2 class="section-title">Information We Collect</h2>
+        <span class="section-num">7</span>
+        <h2>Data Retention &amp; Your Control</h2>
       </div>
-      <p>
-        PortraitLab is designed around data minimization. We only collect and process the information required to deliver curated AI photo prompts and optional user account authentication:
+      <p class="policy-body">
+        Because all information resides solely on your device, you hold complete, immediate control over retention and deletion at any time:
       </p>
       <ul class="policy-list">
-        <li>
-          <strong>Account Information (Optional):</strong> You can browse, filter (including Men and Women filters and photography categories), search, and copy prompts without creating an account. If you choose to sign up or log in to unlock Favorites, we process your email address, encrypted authentication credentials via Firebase Authentication, and a minimal user profile record in our Cloud Firestore <strong>users</strong> collection (user ID, email address, and account timestamps).
-        </li>
-        <li>
-          <strong>Public Prompt Metrics:</strong> When you open or copy a prompt from the <strong>prompts</strong> collection, PortraitLab updates aggregate view counts and copy counts on that prompt document to display community popularity. These counters do not publicly expose your identity.
-        </li>
+        <li><span><strong>Selective Deletion:</strong> Edit or delete individual transactions, accounts, custom categories, budgets, or saved bill splits directly inside the app.</span></li>
+        <li><span><strong>One-Tap Complete Wipe:</strong> Permanently erase all local records, settings, and attached receipt photos at once via <strong>Settings &rarr; Privacy, Legal &amp; About &rarr; Erase All Local Data</strong>.</span></li>
+        <li><span><strong>Uninstall Removal:</strong> Uninstalling BudgetBuddy from your Android device automatically removes its private local database and stored receipt images.</span></li>
+        <li><span><strong>Permission Control:</strong> You can revoke optional Microphone or Notification access anytime in Android System Settings.</span></li>
       </ul>
     </section>
 
-    <section class="policy-section">
+    <!-- Section 8 -->
+    <section id="children" class="neo-card policy-section">
       <div class="section-header">
-        <span class="section-number">2</span>
-        <h2 class="section-title">Information Stored Locally on Your Device</h2>
+        <span class="section-num">8</span>
+        <h2>Children's Privacy</h2>
       </div>
-      <p>
-        To keep your personal browsing and creative workflow fast and private, the following data is stored strictly locally on your Android device using local app storage and is <strong>not</strong> uploaded to Cloud Firestore:
-      </p>
-      <ul class="policy-list">
-        <li>
-          <strong>Saved Favorites &amp; Likes:</strong> Prompts you bookmark or like are saved in local on-device storage so you can access your collection anytime.
-        </li>
-        <li>
-          <strong>Copy History &amp; Recently Viewed Prompts:</strong> Prompts you copy to your clipboard and prompts you view are logged locally on your device so you can revisit or clear them anytime from the Profile screen.
-        </li>
-        <li>
-          <strong>App Preferences:</strong> Your appearance preference (Dark Mode or Light Mode), default browsing layout, and notification toggle state are stored locally on your device.
-        </li>
-      </ul>
-      <div class="callout-box">
-        You can clear your Copy History, Search History, and Recently Viewed History at any time directly inside the PortraitLab Profile tab, or by clearing app storage in Android Settings.
-      </div>
-    </section>
-
-    <section class="policy-section">
-      <div class="section-header">
-        <span class="section-number">3</span>
-        <h2 class="section-title">Clipboard &amp; External AI Apps (ChatGPT &amp; Gemini)</h2>
-      </div>
-      <p>
-        PortraitLab makes it easy to use curated prompts in your favorite AI image generators:
-      </p>
-      <ul class="policy-list">
-        <li>
-          <strong>Clipboard Write-Only Access:</strong> PortraitLab only writes text to your Android system clipboard when you explicitly tap the <strong>Copy Prompt</strong> button. PortraitLab never reads or monitors your clipboard in the background.
-        </li>
-        <li>
-          <strong>Opening ChatGPT or Google Gemini:</strong> After copying a prompt, PortraitLab presents an option to <strong>Open in ChatGPT</strong> or <strong>Open in Gemini</strong>. Selecting either button launches the respective installed Android application or official web app. Your use of ChatGPT (OpenAI) or Gemini (Google) is governed by their respective privacy policies and terms of service.
-        </li>
-      </ul>
-    </section>
-
-    <section class="policy-section">
-      <div class="section-header">
-        <span class="section-number">4</span>
-        <h2 class="section-title">Third-Party Services &amp; Infrastructure</h2>
-      </div>
-      <p>
-        PortraitLab relies on trusted cloud infrastructure providers solely to power authentication, prompt delivery, and image loading:
-      </p>
-      <ul class="policy-list">
-        <li>
-          <strong>Google Firebase (Authentication &amp; Cloud Firestore):</strong> Used to authenticate user accounts and host the <strong>users</strong> and <strong>prompts</strong> collections over encrypted HTTPS connections.
-        </li>
-        <li>
-          <strong>Image Hosting &amp; Content Delivery:</strong> Prompt preview images are loaded over standard network connections and cached temporarily on your device for smooth scrolling performance.
-        </li>
-      </ul>
-    </section>
-
-    <section class="policy-section">
-      <div class="section-header">
-        <span class="section-number">5</span>
-        <h2 class="section-title">Data Security &amp; Retention</h2>
-      </div>
-      <p>
-        All network communications between the PortraitLab Android app and Firebase servers are encrypted in transit using HTTPS/TLS. Cloud Firestore security rules enforce strict access controls so that each authenticated user can only read or update their own user document in the <strong>users</strong> collection.
-      </p>
-      <p>
-        We retain your user account record only for as long as your PortraitLab account remains active. Local on-device data (Favorites, Copy History, and Settings) remains on your device until you clear it in the app or uninstall PortraitLab.
+      <p class="policy-body">
+        BudgetBuddy is a personal finance utility and is not directed to children under the age of 13 (or the applicable minimum age in your jurisdiction). Because the application operates entirely offline and collects no personal data, we do not knowingly collect, store, or process personal information from children.
       </p>
     </section>
 
-    <section class="policy-section">
+    <!-- Section 9 -->
+    <section id="disclaimer" class="neo-card policy-section">
       <div class="section-header">
-        <span class="section-number">6</span>
-        <h2 class="section-title">Your Rights &amp; Data Deletion</h2>
+        <span class="section-num">9</span>
+        <h2>Financial Disclaimer &amp; Policy Updates</h2>
       </div>
-      <p>
-        You have full control over your information:
+      <p class="policy-body">
+        <strong>Informational Tool Only:</strong> BudgetBuddy is a manual expense-tracking, budgeting, and bill-splitting utility provided for personal informational purposes. It does not connect to banks, execute financial transactions, move funds, or offer financial, accounting, tax, investment, or legal advice.
       </p>
-      <ul class="policy-list">
-        <li>
-          <strong>Clear Local Data Instantly:</strong> Use the <strong>Copy History → Clear Copy History</strong> option in the Profile tab or clear the app's local storage in Android system settings.
-        </li>
-        <li>
-          <strong>Sign Out or Delete Your Account:</strong> You may sign out at any time from the Profile screen. To request permanent deletion of your PortraitLab user account and associated record in the <strong>users</strong> collection, contact us via the support email below and we will process your request promptly.
-        </li>
-      </ul>
-    </section>
-
-    <section class="policy-section">
-      <div class="section-header">
-        <span class="section-number">7</span>
-        <h2 class="section-title">Children's Privacy &amp; Policy Updates</h2>
-      </div>
-      <p>
-        PortraitLab is intended for general creative audiences and does not knowingly collect personal information from children under the age of 13. If you believe a child has submitted personal data to us, please contact us so we can remove it immediately.
-      </p>
-      <p>
-        We may update this Privacy Policy from time to time to reflect improvements to PortraitLab. Any updates will be posted on this page with a revised "Last Updated" date.
+      <p class="policy-body">
+        <strong>Updates to This Policy:</strong> If future versions of BudgetBuddy introduce new functionality that affects privacy or permissions, we will update this public Privacy Policy page and the in-app <strong>Settings &rarr; Privacy Policy</strong> screen along with a revised effective date.
       </p>
     </section>
 
-    <div class="contact-card">
-      <div class="contact-info">
-        <h3>Questions about your privacy?</h3>
+    <!-- Quick FAQ (Pure HTML <details>/<summary>, no JavaScript) -->
+    <section class="neo-card policy-section" aria-labelledby="faq-heading">
+      <div class="section-header">
+        <span class="section-num">?</span>
+        <h2 id="faq-heading">Quick Privacy Answers</h2>
+      </div>
+      <div>
+        <details class="faq-item">
+          <summary>Does BudgetBuddy connect to my bank account or read my SMS?</summary>
+          <div class="faq-answer">
+            No. BudgetBuddy never connects to banks, never requests SMS permissions, and never reads your messages. All expenses, accounts, and budgets are entered by you manually, via optional Voice Entry, or via your own local ZIP backup.
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>What happens when I use Voice Entry?</summary>
+          <div class="faq-answer">
+            Voice Entry requests Android's optional Microphone permission and passes your spoken phrase to your device's built-in Android Speech Recognition service to fill out the expense form. BudgetBuddy does not save or upload audio recordings.
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Can the developer recover my data if I lose my phone?</summary>
+          <div class="faq-answer">
+            No. Because BudgetBuddy is 100% offline and stores nothing on remote servers, we have zero access to your records. We recommend creating periodic local ZIP backups under <strong>Settings &rarr; Backup &amp; Restore</strong>.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Section 10: Contact Us CTA -->
+    <section id="contact" class="neo-card contact-card" aria-labelledby="contact-heading">
+      <div class="contact-text">
+        <h2 id="contact-heading">10. Questions or Privacy Requests?</h2>
         <p>
-          Reach out to the PortraitLab team anytime at
-          <a href="mailto:portraitlab18@gmail.com">portraitlab18@gmail.com</a>
+          If you have any questions about this Privacy Policy, app permissions, or BudgetBuddy, email our developer support anytime at <strong>budgetbuddy1878@gmail.com</strong>.
         </p>
       </div>
-    </div>
-
-    <footer class="footer">
-      &copy; 2026 PortraitLab — Discover. Copy. Create. All rights reserved.
-    </footer>
+      <a class="neo-btn" href="mailto:budgetbuddy1878@gmail.com?subject=Privacy%20Inquiry%20-%20BudgetBuddy">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect width="20" height="16" x="2" y="4" rx="2" />
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+        </svg>
+        budgetbuddy1878@gmail.com
+      </a>
+    </section>
   </main>
 
-  <script>
-    (function () {
-      const htmlEl = document.documentElement;
-      const toggleBtn = document.getElementById('themeToggle');
-      const themeLabel = document.getElementById('themeLabel');
-
-      if (toggleBtn && themeLabel) {
-        toggleBtn.addEventListener('click', function () {
-          const current = htmlEl.getAttribute('data-theme') || 'dark';
-          const next = current === 'dark' ? 'light' : 'dark';
-          htmlEl.setAttribute('data-theme', next);
-          themeLabel.textContent = next === 'dark' ? 'Light Mode' : 'Dark Mode';
-        });
-      }
-    })();
-  </script>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span><strong>BudgetBuddy</strong> &bull; Offline Personal Finance for Android</span>
+      <span>Package: <code>com.aistudio.budgetbuddy.xkpqzm</code> &bull; &copy; 2026 BudgetBuddy</span>
+    </div>
+  </footer>
 </body>
 </html>
